@@ -8,8 +8,8 @@
 - Sunday online meeting :
       - 6:00 p.m. on Facebook.
       - Make sure everything is on track.
-- Slack message: Reply in ***24*** hr
-- Face message: Reply in ***12*** hr
 
 Communication policies
 - All question on Facebook. Require to @ people
+- Slack message: Reply in ***24*** hr
+- Face message: Reply in ***12*** hr
